@@ -1,2 +1,3 @@
-# farmacialaca1587-api
-ScrumDev AI backend (farmacialaca1587-api)
+# FARMACIALACA1587 - Backend
+
+FastAPI desplegado en Render.
